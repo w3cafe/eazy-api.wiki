@@ -1,0 +1,2 @@
+ - UI TO Modify Schema 
+ - UI TO Bulk Enter table entries.
